@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.ElectricityBillEstimator"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <item name="colorPrimary">#1451C6</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#EAF2FF</item>
+        <item name="colorOnPrimaryContainer">#172439</item>
+
+        <item name="colorSecondary">#334F80</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#EAF2FF</item>
+        <item name="colorOnSecondaryContainer">#172439</item>
+
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#172439</item>
+        <item name="colorOnSurfaceVariant">#526079</item>
+        <item name="colorOutline">#7A879B</item>
+
+        <item name="android:colorAccent">#1451C6</item>
+        <item name="android:windowBackground">#F7F9FC</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+    </style>
+
+    <style name="Theme.ElectricityBillEstimator"
+        parent="Base.Theme.ElectricityBillEstimator" />
+
+</resources>
